@@ -1,0 +1,13 @@
+#include<stdio.h> 
+void mall(int *a);
+int main() {
+    int g=10;
+    mall(&g);
+    printf("result : g = %d\n",g);
+    return 0;
+}
+void mall(int *a)
+{
+      *a=99;
+    printf("display : *a = %d\n",*a);
+}         
